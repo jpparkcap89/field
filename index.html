@@ -75,6 +75,13 @@ nav a:hover{color:var(--pri)}
 .card .act{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
 .card .btn{min-height:44px;padding:8px 14px;font-size:15px}
 .pages{font-size:13px;color:var(--sub)}
+.ws{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:10px 12px;border-radius:12px;background:var(--pri2)}
+.ws b{font-size:14px;color:var(--pri);margin-right:2px}
+.wl{display:inline-flex;align-items:baseline;gap:4px;min-height:34px;padding:5px 11px;border-radius:999px;background:var(--card);border:1.5px solid var(--line);color:var(--ink);font-size:14px;font-weight:700;text-decoration:none}
+.wl small{font-weight:400;font-size:12px;color:var(--sub)}
+.wl:hover,.wl.on{border-color:var(--pri);color:var(--pri)}
+.wl.on{background:var(--pri);color:#fff}.wl.on small{color:#e9e6ff}
+.wl:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 .empty{padding:30px;text-align:center;border:2px dashed var(--line);border-radius:18px;color:var(--sub)}
 .mapw{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
 .map{position:relative;display:block;width:100%;padding:10px;border-radius:24px;border:1px solid var(--line);background:#fff;cursor:zoom-in;box-shadow:0 22px 44px -28px #4b3bb5a0;font:inherit;transition:transform .25s,box-shadow .25s}
@@ -238,7 +245,8 @@ const C=[
  {n:'중10',lv:'m',t:'별과 지구를 탐구하는 하루',r:['안성맞춤천문과학관','안성환경교육센터'],sb:[['과학',[1,2,3]],['수학',[1]]],p:369},
  {n:'중11',lv:'m',t:'책과 습지 사이, 배다리 산책',r:['평택시립 배다리도서관','배다리생태공원'],sb:[['도덕',[1,2,3]],['과학',[1]]],p:407}
 ];
-C.forEach((c,i)=>{c.img='img/c'+(i+1)+'.jpg';c.end=(C[i+1]?C[i+1].p:433)-1});
+const W={"초1": [["활동지", 17]], "초2": [["활동지", 36]], "초3": [["활동지", 48]], "초4": [["활동지", 65]], "중1": [["사회", 78], ["진로", 87], ["과학", 97], ["도덕", 111]], "중2": [["미술", 124], ["진로", 138], ["사회", 149]], "중3": [["수학", 164], ["사회", 176], ["과학", 184], ["사회(환경)", 195]], "중4": [["역사", 207], ["한문", 214]], "중5": [["역사", 231], ["사회", 251]], "중6": [["영어", 263], ["역사", 278]], "중7": [["영어", 304], ["미술", 313], ["사회", 325]], "중8": [["한문", 333], ["체육 개요", 341], ["역사", 345]], "중9": [["체육", 357]], "중10": [["과학", 375], ["수학", 396]], "중11": [["도덕", 411], ["과학", 421]]};
+C.forEach((c,i)=>{c.w=W[c.n]||[];c.img='img/c'+(i+1)+'.jpg';c.end=(C[i+1]?C[i+1].p:433)-1});
 const G=[['','전체'],['e12','초1~2'],['e34','초3~4'],['e56','초5~6'],['m1','중1'],['m2','중2'],['m3','중3']];
 const S=['','사회','역사','도덕','수학','과학','영어','한문','미술','체육','진로'];
 let fg='',fs='';
@@ -259,6 +267,7 @@ function card(c){
   <div class="bd"><span class="who">${who}</span><h3>${c.t}</h3>
   <p class="route">${c.r.join('<i>→</i>')}</p><ul class="subs">${tags}</ul>
   <div class="act">${own}<a class="btn${c.f?'':' main'}" href="${E}#page=${c.p}" target="_blank" rel="noopener">전자책 ${c.p}쪽</a></div>
+  <div class="ws"><b>📝 활동지</b>${c.w.map(([s,p])=>`<a class="wl${fs&&base(s)===fs?' on':''}" href="${E}#page=${p}" target="_blank" rel="noopener" title="전자책 ${p}쪽">${s}<small>${p}쪽</small></a>`).join('')}</div>
   <span class="pages">전자책 ${c.p}~${c.end}쪽${c.f?' · 코스 PDF는 이 부분만 따로 묶은 파일':''}</span></div></article>`;
 }
 const grid=document.getElementById('grid'),cnt=document.getElementById('count');
