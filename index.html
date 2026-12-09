@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 평택 현장체험학습 자료집</title>
+<meta name="claude:search" content="2026 평택 현장체험학습 자료집을 웹으로 옮긴 안내 사이트입니다. 초등 4개, 중등 11개 코스를 학년과 교과로 골라 보고, 코스별 PDF와 전자책의 해당 쪽을 바로 엽니다. 체험처 지도, 활용 안내, 자료 내려받기 목록이 함께 있는 교육 자료 포털입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: 교사가 체험학습을 고르는 실용 안내, 밝고 친근하게
+   IDEA 자료집 표지·지도처럼 평택 들녘 위에 놓인 코스 안내판
+   PICTURE 표지 일러스트와 평택 체험학습 지도, 코스마다 체험처 사진
+   COLOUR 흰 바탕, 보라 #4b3bb5 주도, 들녘 연두 #8fc46a 보조, 해바라기 #ffc83d 강조
+   TYPE Jua 제목 + Noto Sans KR 본문
+   LAYOUT 넓은 화면은 제목·바로가기 | 표지 그림, 아래 찾기·카드 격자; 휴대폰은 한 줄로 쌓기 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14112a);--ink:light-dark(#1d1a33,#ecebf7);--sub:light-dark(#5b5875,#b4b1cc);--card:light-dark(#ffffff,#1e1a3a);--line:light-dark(#e4e1f2,#332e58);--pri:light-dark(#4b3bb5,#a99cff);--pri2:light-dark(#efeafe,#2a2452);--grn:light-dark(#e9f5df,#1c2e22);--grnk:light-dark(#2f6b21,#9fd884);--sun:#ffc83d;--sky:light-dark(#e6f3ff,#18233d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+img{max-width:100%;display:block}
+a{color:var(--pri)}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.2vw,54px)}
+h2{font-size:clamp(26px,3.4vw,36px)}
+h3{font-size:21px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+nav b{font-family:Jua,sans-serif;font-weight:400;font-size:19px;color:var(--pri);margin-right:auto}
+nav a{text-decoration:none;color:var(--ink);font-weight:500;font-size:15px;padding:6px 2px}
+nav a:hover{color:var(--pri)}
+.hero{background:linear-gradient(180deg,var(--sky),var(--bg))}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.kick{color:var(--pri);font-weight:700;margin:0 0 10px}
+.lead{font-size:17px;color:var(--sub);margin:16px 0 24px;max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:12px;font-weight:700;text-decoration:none;border:2px solid var(--pri);color:var(--pri);background:var(--card)}
+.btn.main{background:var(--pri);color:var(--bg)}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,.chip:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.btn small{font-weight:400;opacity:.85}
+.cover{border-radius:24px;overflow:hidden;box-shadow:0 18px 40px -24px #4b3bb580}
+.cover img{width:100%;aspect-ratio:1200/859;object-fit:cover}
+.stats{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:26px;color:var(--sub)}
+.stats strong{display:block;font-family:Jua,sans-serif;font-weight:400;font-size:30px;color:var(--ink);line-height:1.1}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.flow div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.flow b{display:block;color:var(--pri);font-size:17px}
+.flow span{font-size:14px;color:var(--sub)}
+.find{background:var(--pri2)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 24px;margin-bottom:18px}
+.head p{margin:6px 0 0;color:var(--sub)}
+.filters{display:grid;gap:10px;margin-bottom:22px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row>span{width:4.2em;font-weight:700;font-size:15px;color:var(--sub)}
+.chip{min-height:40px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:500 15px "Noto Sans KR",sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:var(--bg)}
+.count{font-weight:700;color:var(--pri);white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:18px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.card .ph{position:relative;aspect-ratio:16/9;background:var(--grn)}
+.card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;left:12px;top:12px;background:var(--sun);color:#2a2200;font-weight:700;font-size:14px;padding:3px 10px;border-radius:8px}
+.tag.m{background:#4b3bb5;color:#fff}
+.card .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.who{font-size:14px;font-weight:700;color:var(--grnk)}
+.route{font-size:15px;color:var(--sub);margin:0}
+.route i{font-style:normal;color:var(--pri);padding:0 3px}
+.subs{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.subs li{font-size:13px;background:var(--grn);color:var(--grnk);padding:3px 9px;border-radius:7px}
+.subs li.ras{background:var(--pri2);color:var(--pri)}
+.card .act{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.card .btn{min-height:44px;padding:8px 14px;font-size:15px}
+.pages{font-size:13px;color:var(--sub)}
+.empty{padding:30px;text-align:center;border:2px dashed var(--line);border-radius:18px;color:var(--sub)}
+.mapw{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.map{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.legend{list-style:none;padding:0;margin:16px 0 22px;display:grid;gap:8px}
+.legend li{display:flex;gap:10px;align-items:baseline}
+.dot{flex:none;width:12px;height:12px;border-radius:50%;transform:translateY(1px)}
+.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.file{display:flex;gap:14px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--card);text-decoration:none;color:var(--ink);min-height:84px}
+.file:hover{border-color:var(--pri)}
+.file .ic{flex:none;width:44px;height:54px;border-radius:6px 14px 6px 6px;background:var(--pri);color:#fff;display:grid;place-items:center;font:700 12px "Noto Sans KR",sans-serif}
+.file b{display:block}
+.file span{font-size:14px;color:var(--sub)}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.notes div{background:var(--grn);border-radius:18px;padding:20px 22px}
+.notes ul{margin:10px 0 0;padding-left:1.1em}
+.notes li{margin:4px 0}
+footer{background:#2a2160;color:#e9e6ff}
+footer a{color:#ffd970}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer p{margin:4px 0}
+@media(max-width:820px){.hero .wrap,.mapw{grid-template-columns:minmax(0,1fr)}.cover{order:-1}}
+@media(max-width:600px){nav .wrap a{font-size:14px}.flow{grid-template-columns:minmax(0,1fr)}.row>span{width:100%}}
+@media(prefers-reduced-motion:no-preference){.card{transition:transform .2s}.card:hover{transform:translateY(-3px)}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>평택 현장체험학습</b><a href="#courses">코스 찾기</a><a href="#map">지도</a><a href="#files">자료 내려받기</a><a href="#guide">활용 안내</a></div></nav>
+
+<header class="band hero"><div class="wrap">
+  <div>
+    <p class="kick">평택 교사행정업무 Zero-ON</p>
+    <h1>교사 부담은 Zero,<br>지역 배움은 ON</h1>
+    <p class="lead">2026 평택 현장체험학습 자료집. 교육과정과 연계한 1일형 코스 15개와 교과별 활동지를 학년·교과로 찾고, 필요한 쪽을 바로 엽니다.</p>
+    <div class="btns">
+      <a class="btn main" href="pdf/ebook.pdf" target="_blank" rel="noopener">전자책 전체 보기 <small>PDF 434쪽</small></a>
+      <a class="btn" href="#courses">코스 찾기</a>
+    </div>
+    <div class="stats"><div><strong>4</strong>초등 코스</div><div><strong>11</strong>중등 코스</div><div><strong>36</strong>체험처</div></div>
+  </div>
+  <div class="cover"><img src="img/cover.jpg" alt="책과 체험처를 둘러싼 학생들을 그린 자료집 표지 그림"></div>
+</div></header>
+
+<section class="band" aria-label="자료집 구성"><div class="wrap">
+  <h2>코스마다 이렇게 실려 있어요</h2>
+  <p style="color:var(--sub);margin:8px 0 0">코스 꾸러미(체험처·연계 교과·성취기준·운영 흐름) 다음에 교과별 활동지가 사전 → 현장 → 사후 순서로 이어집니다.</p>
+  <div class="flow">
+    <div><b>사전</b><span>책 읽기·배경지식, 모둠 과제 정하기</span></div>
+    <div><b>현장</b><span>체험처 미션지, 관찰·기록·체험</span></div>
+    <div><b>사후</b><span>정리·발표·글쓰기, 논술형 평가(선택)</span></div>
+  </div>
+</div></section>
+
+<section class="band find" id="courses"><div class="wrap">
+  <div class="head">
+    <div><h2>코스 찾기</h2><p>학년과 교과를 고르면 맞는 코스만 남습니다. 버튼을 누르면 PDF가 새 창에서 열립니다.</p></div>
+    <span class="count" id="count" aria-live="polite"></span>
+  </div>
+  <div class="filters">
+    <div class="row" id="fg"><span>학년</span></div>
+    <div class="row" id="fs"><span>교과</span></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="band" id="map"><div class="wrap mapw">
+  <a class="map" href="pdf/guide.pdf#page=4" target="_blank" rel="noopener"><img src="img/map.jpg" alt="평택시와 안성 일대에 초등 4코스, 중등 11코스의 체험처 36곳을 표시한 지도" loading="lazy"></a>
+  <div>
+    <h2>평택 현장체험학습 지도</h2>
+    <p style="color:var(--sub)">초등 4코스·중등 11코스의 체험처 36곳을 한 장에 담았습니다. 번호는 코스 번호이고, 초등은 ‘초’를 붙여 표시합니다.</p>
+    <ul class="legend">
+      <li><span class="dot" style="background:#e05a4f"></span>역사</li>
+      <li><span class="dot" style="background:#6dbb4b"></span>생태</li>
+      <li><span class="dot" style="background:#f2a33a"></span>예술</li>
+      <li><span class="dot" style="background:#3a8fd8"></span>체육</li>
+      <li><span class="dot" style="background:#9b6bd1"></span>진로</li>
+      <li><span class="dot" style="background:#e8c440"></span>독서</li>
+    </ul>
+    <div class="btns"><a class="btn" href="pdf/guide.pdf#page=4" target="_blank" rel="noopener">지도 크게 보기</a></div>
+  </div>
+</div></section>
+
+<section class="band" id="files" style="background:var(--sky)"><div class="wrap">
+  <div class="head"><div><h2>자료 내려받기</h2><p>PDF는 새 창에서 열리고, 뷰어의 내려받기 단추로 저장할 수 있습니다.</p></div></div>
+  <div class="files" id="files-list"></div>
+</div></section>
+
+<section class="band" id="guide"><div class="wrap">
+  <h2>활용 안내</h2>
+  <div class="notes" style="margin-top:18px">
+    <div><h3>찾아가는 방법</h3><ul>
+      <li>전자책에서는 차례의 코스 이름을 누르면 해당 코스로 바로 이동합니다.</li>
+      <li>모든 쪽 아래 ‘차례로’를 누르면 차례로 돌아옵니다.</li>
+      <li>PDF 뷰어의 책갈피 창을 열면 코스·교과별로 바로 찾아갈 수 있습니다.</li>
+      <li>이 누리집의 ‘전자책 ○쪽’ 단추는 그 코스의 첫 쪽으로 엽니다.</li>
+    </ul></div>
+    <div><h3>활용할 때 유의할 점</h3><ul>
+      <li>체험처 운영 시간·예약 방법·관람료는 바뀔 수 있으니 계획 전에 꼭 확인하세요.</li>
+      <li>체험처 동선과 안전 사항은 운영 전에 확인하세요.</li>
+      <li>활동지는 학교 교육과정과 체험 일정에 맞게 수정·보완하여 활용하세요. 수정용 한글(hwpx) 파일이 함께 배포됩니다.</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div><p><b>2026 평택 현장체험학습 자료집</b></p><p>경기도평택교육지원청 · 평택「교사 행정업무 Zero-ON」 현장체험학습 지원단 · 발행 2026년 12월</p></div>
+  <div><p><a href="pdf/ebook.pdf#page=433" target="_blank" rel="noopener">사진 출처</a> · <a href="pdf/ebook.pdf#page=434" target="_blank" rel="noopener">만든 사람들</a></p></div>
+</div></footer>
+
+<script>
+{
+const E='pdf/ebook.pdf';
+const C=[
+ {n:'초1',lv:'e',t:'오성 한 마당',g:'초1~6',gr:['e12','e34','e56'],r:['평택생명농업센터','공간미학·신리들녘'],s:['R 농사 이야기 책 읽기','A 볏짚 그림엽서','S 논길 걷기, 허수아비와 참새 놀이'],p:8,f:'pdf/elem1.pdf'},
+ {n:'초2',lv:'e',t:'손으로 찍고 두드리는 인문학',g:'초3~6',gr:['e34','e56'],r:['삼봉기념관·문헌사','웃다리문화촌'],s:['R 정도전 이야기','A 『삼봉집』 목판 탁본, 도토리팽이','S 팽이 돌리기, 장군멍군 놀이'],p:29,f:'pdf/elem2.pdf'},
+ {n:'초3',lv:'e',t:'책으로 만나고, 몸으로 표현하는 하루',g:'초3~6',gr:['e34','e56'],r:['평택시립 배다리도서관','배다리생태공원'],s:['R 궁궐 그림책','A 근정전 입체 퍼즐','S 두억시니 몸놀이'],p:41,f:'pdf/elem3.pdf'},
+ {n:'초4',lv:'e',t:'가을 탐험, 소풍정원',g:'초1~2 · 오전형',gr:['e12'],r:['바람새마을','소풍정원'],s:['R 가을 그림책','A 낙엽 만다라, 떡메치기 노래','S 곰사냥 몸놀이'],p:60},
+ {n:'중1',lv:'m',t:'바다를 지킨 사람들, 바다로 떠난 사람들',r:['해군2함대 서해수호관·천안함 기념관','평택항 홍보관','수도사'],sb:[['사회',[3]],['진로',[1,2,3]],['과학',[3]],['도덕',[1]]],p:71},
+ {n:'중2',lv:'m',t:'평택호, 예술과 독립을 품다',r:['평택호예술관','평택3·1운동기념광장','민세 안재홍 생가'],sb:[['미술',[1,2,3]],['진로',[1,2,3]],['사회',[1,2,3]]],p:117},
+ {n:'중3',lv:'m',t:'새 도시는 어떻게 숨 쉴까',r:['평택아트센터','오썸플렉스·평택환경교육센터','스타필드 안성'],sb:[['수학',[1,2,3]],['사회(지리)',[1,2,3]],['과학',[1,2,3]],['사회(환경)',[1,2,3]]],p:157},
+ {n:'중4',lv:'m',t:'발밑에 잠든 평택의 시간',r:['대동법시행기념비','역사유적근린공원(평택 소사동 유적)','용죽역사공원(용이·죽백동 유적)'],sb:[['역사',[2,3]],['한문',[2]]],p:201},
+ {n:'중5',lv:'m',t:'기찻길이 바꾼 도시, 평택',r:['평택역 광장','원평동 옛 도심','통복시장·송탄시장'],sb:[['역사',[2,3]],['사회',[1,3]]],p:224},
+ {n:'중6',lv:'m',t:'한 골목에서 만나는 세계, 송탄',r:['송탄 미군기지 일대','평택국제중앙시장','안성 3·1운동기념관'],sb:[['역사',[2,3]],['영어',[1,2,3]]],p:256},
+ {n:'중7',lv:'m',t:'팽성, 서로 다른 삶이 이웃이 되기까지',r:['팽성생활사박물관','평택시국제교류재단'],sb:[['영어',[1,2,3]],['미술',[1,2,3]],['사회',[1]]],p:296},
+ {n:'중8',lv:'m',t:'조선을 설계한 사람, 마을을 지켜 온 문화',r:['평택 정도전 사당','웃다리문화촌','진위천유원지'],sb:[['한문',[1,2,3]],['체육',[1,2]],['역사',[1,2,3]]],p:329},
+ {n:'중9',lv:'m',t:'무봉산에서 몸으로 배우는 하루',r:['무봉산청소년수련원'],sb:[['체육',[1,2]]],p:352},
+ {n:'중10',lv:'m',t:'별과 지구를 탐구하는 하루',r:['안성맞춤천문과학관','안성환경교육센터'],sb:[['과학',[1,2,3]],['수학',[1]]],p:369},
+ {n:'중11',lv:'m',t:'책과 습지 사이, 배다리 산책',r:['평택시립 배다리도서관','배다리생태공원'],sb:[['도덕',[1,2,3]],['과학',[1]]],p:407}
+];
+C.forEach((c,i)=>{c.img='img/c'+(i+1)+'.jpg';c.end=(C[i+1]?C[i+1].p:433)-1});
+const G=[['','전체'],['e12','초1~2'],['e34','초3~4'],['e56','초5~6'],['m1','중1'],['m2','중2'],['m3','중3']];
+const S=['','사회','역사','도덕','수학','과학','영어','한문','미술','체육','진로'];
+let fg='',fs='';
+const gtxt=a=>a.length===3?'중1~3':a.length===1?'중'+a[0]:a[1]-a[0]===1?'중'+a[0]+'~'+a[1]:'중'+a.join('·');
+const base=s=>s.replace(/\(.*\)/,'');
+function match(c){
+  if(c.lv==='e'){ if(fs) return false; return !fg||c.gr.includes(fg); }
+  if(fg&&fg[0]==='e') return false;
+  const y=fg?+fg[1]:0;
+  return c.sb.some(([s,gs])=>(!fs||base(s)===fs)&&(!y||gs.includes(y)));
+}
+function card(c){
+  const mid=c.lv==='m';
+  const who=mid?'중등 · '+[...new Set(c.sb.flatMap(x=>x[1]))].sort().map(x=>'중'+x).join('·'):'초등 · '+c.g;
+  const tags=mid?c.sb.map(([s,g])=>`<li>${s} ${gtxt(g)}</li>`).join(''):c.s.map(x=>`<li class="ras">${x}</li>`).join('');
+  const own=c.f?`<a class="btn main" href="${c.f}" target="_blank" rel="noopener">코스 PDF 열기</a>`:'';
+  return `<article class="card"><div class="ph"><img src="${c.img}" alt="${c.r[0]}" loading="lazy"><span class="tag${mid?' m':''}">${mid?'중등 '+c.n.slice(1):'초등 '+c.n.slice(1)}</span></div>
+  <div class="bd"><span class="who">${who}</span><h3>${c.t}</h3>
+  <p class="route">${c.r.join('<i>→</i>')}</p><ul class="subs">${tags}</ul>
+  <div class="act">${own}<a class="btn${c.f?'':' main'}" href="${E}#page=${c.p}" target="_blank" rel="noopener">전자책 ${c.p}쪽</a></div>
+  <span class="pages">전자책 ${c.p}~${c.end}쪽${c.f?' · 코스 PDF는 이 부분만 따로 묶은 파일':''}</span></div></article>`;
+}
+const grid=document.getElementById('grid'),cnt=document.getElementById('count');
+function render(){
+  const L=C.filter(match);
+  grid.innerHTML=L.length?L.map(card).join(''):'<p class="empty" style="grid-column:1/-1">초등 코스는 교과 대신 배가스(RAS: 독서·예술·스포츠)로 엮여 있어요. 교과를 ‘전체’로 바꿔 보세요.</p>';
+  cnt.textContent=L.length+'개 코스';
+  document.querySelectorAll('#fg .chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===fg));
+  document.querySelectorAll('#fs .chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===fs));
+  try{localStorage.setItem('pt-filter',JSON.stringify({fg,fs}))}catch(e){}
+}
+const chip=(v,l)=>`<button type="button" class="chip" data-v="${v}">${l}</button>`;
+document.getElementById('fg').insertAdjacentHTML('beforeend',G.map(([v,l])=>chip(v,l)).join(''));
+document.getElementById('fs').insertAdjacentHTML('beforeend',S.map(v=>chip(v,v||'전체')).join(''));
+document.getElementById('fg').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){fg=b.dataset.v;render()}});
+document.getElementById('fs').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){fs=b.dataset.v;render()}});
+try{const s=JSON.parse(localStorage.getItem('pt-filter')||'{}');fg=s.fg||'';fs=s.fs||''}catch(e){}
+render();
+const F=[
+ ['pdf/ebook.pdf','2026 평택 현장체험학습 자료집 (전자책)','전체 434쪽 · 27MB'],
+ ['pdf/guide.pdf','길잡이 · 지도 · 찾아보기','표지, 일러두기, 차례, 지도, 학년별·교과별 찾아보기 · 4MB'],
+ ['pdf/elem1.pdf','초등 1. 오성 한 마당','초1~6 · 2.1MB'],
+ ['pdf/elem2.pdf','초등 2. 손으로 찍고 두드리는 인문학','초3~6 · 2MB'],
+ ['pdf/elem3.pdf','초등 3. 책으로 만나고, 몸으로 표현하는 하루','초3~6 · 1.6MB']
+];
+document.getElementById('files-list').innerHTML=F.map(([h,t,d])=>`<a class="file" href="${h}" target="_blank" rel="noopener"><span class="ic">PDF</span><span><b>${t}</b><span>${d}</span></span></a>`).join('');
+}
+</script>
+</body>
+</html>
